@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alumni Connect Hub</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Load Supabase JS client -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.44.0/dist/umd/supabase.min.js"></script>
+</head>
+<body>
+  <header>
+    <h1>🎓 Alumni Connect Hub</h1>
+    <button id="signout-btn" style="display:none;">Sign Out</button>
+  </header>
+
+  <main>
+    <!-- Auth form -->
+    <section id="auth-section">
+      <h2>Sign In</h2>
+      <form id="login-form">
+        <input type="email" id="email" placeholder="you@college.edu" required />
+        <button type="submit">Send Magic Link</button>
+      </form>
+    </section>
+
+    <!-- Directory -->
+    <section id="directory-section" style="display:none;">
+      <h2>Alumni Directory</h2>
+      <div id="directory-list"></div>
+    </section>
+
+    <!-- Events -->
+    <section id="events-section" style="display:none;">
+      <h2>Upcoming Events</h2>
+      <div id="events-list"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
